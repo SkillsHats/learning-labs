@@ -1,0 +1,27 @@
+# Allow only the viewer-facing files selected for publication.
+*
+!/.gitignore
+!/README.md
+!/ai/
+!/ai/skills-over-mcp/
+!/ai/skills-over-mcp/docs/
+!/ai/skills-over-mcp/protocol/
+!/ai/skills-over-mcp/skills/
+!/ai/skills-over-mcp/skills/sdk-migration-review/
+!/ai/skills-over-mcp/skills/sdk-migration-review/references/
+!/ai/skills-over-mcp/skills/sdk-migration-review/scripts/
+!/ai/skills-over-mcp/README.md
+!/ai/skills-over-mcp/check_mcp.py
+!/ai/skills-over-mcp/docs/api-reference.md
+!/ai/skills-over-mcp/docs/migration-guide.md
+!/ai/skills-over-mcp/example_sdk.py
+!/ai/skills-over-mcp/expected-output.txt
+!/ai/skills-over-mcp/protocol/01-skills-list.json
+!/ai/skills-over-mcp/protocol/02-skills-get.json
+!/ai/skills-over-mcp/protocol/03-resources-read.json
+!/ai/skills-over-mcp/protocol/capabilities-excerpt.json
+!/ai/skills-over-mcp/protocol/skill-entry.json
+!/ai/skills-over-mcp/server.py
+!/ai/skills-over-mcp/skills/sdk-migration-review/SKILL.md
+!/ai/skills-over-mcp/skills/sdk-migration-review/references/review-checklist.md
+!/ai/skills-over-mcp/skills/sdk-migration-review/scripts/validate_config.py

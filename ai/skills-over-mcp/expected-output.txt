@@ -1,0 +1,2 @@
+migration-guide.md:24: replace retry_count with max_retries
+Evidence: api-reference.md — Retry configuration (SDK 2.0)

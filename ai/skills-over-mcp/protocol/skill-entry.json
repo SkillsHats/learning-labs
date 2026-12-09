@@ -1,0 +1,24 @@
+{
+  "uri": "skill://sdk-migration-review/SKILL.md",
+  "frontmatter": {
+    "name": "sdk-migration-review",
+    "description": "Review an SDK migration guide against the target version's API reference. Use when checking renamed, removed, or deprecated configuration keys before publishing a guide or upgrading an example."
+  },
+  "resources": [
+    {
+      "uri": "skill://sdk-migration-review/SKILL.md",
+      "digest": "sha256:190a3f42b5e8622c0f312246e18070c72b5ee23d22413bf89fd187afa9a388a0",
+      "size": 1347
+    },
+    {
+      "uri": "skill://sdk-migration-review/references/review-checklist.md",
+      "digest": "sha256:3ca8891267df7a73ced04a8286036483570cc236c0a767d9130a475a0f4e287a",
+      "size": 745
+    },
+    {
+      "uri": "skill://sdk-migration-review/scripts/validate_config.py",
+      "digest": "sha256:2e650d837db1d60ad6c144533b8d8a245d2dfe3e6f3ec0f33ecd03df3ee69f88",
+      "size": 1586
+    }
+  ]
+}

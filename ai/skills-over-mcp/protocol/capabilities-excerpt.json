@@ -1,0 +1,8 @@
+{
+  "capabilities": {
+    "resources": {},
+    "extensions": {
+      "io.modelcontextprotocol/skills": {}
+    }
+  }
+}
