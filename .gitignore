@@ -25,3 +25,8 @@
 !/ai/skills-over-mcp/skills/sdk-migration-review/SKILL.md
 !/ai/skills-over-mcp/skills/sdk-migration-review/references/review-checklist.md
 !/ai/skills-over-mcp/skills/sdk-migration-review/scripts/validate_config.py
+!/ai/codex-release-tracker/
+!/ai/codex-release-tracker/README.md
+!/ai/codex-release-tracker/CHANGELOG.md
+!/ai/codex-release-tracker/releases.py
+!/ai/codex-release-tracker/test_releases.py

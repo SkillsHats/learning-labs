@@ -4,6 +4,8 @@ Runnable examples that accompany SkillsHats videos and articles. Start with a la
 
 ## AI
 
+- [Codex release tracker](ai/codex-release-tracker/README.md) · Reproduce a missing changelog entry and verify a fix.
+
 - [Skills over MCP](ai/skills-over-mcp/README.md) · Review an SDK migration guide, fix an outdated configuration key, and verify how a local MCP client retrieves the review skill.
 
 ## Add a lab
