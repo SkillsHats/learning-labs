@@ -30,3 +30,11 @@
 !/ai/codex-release-tracker/CHANGELOG.md
 !/ai/codex-release-tracker/releases.py
 !/ai/codex-release-tracker/test_releases.py
+
+!/ai/codex-expense-summary/
+!/ai/codex-expense-summary/README.md
+!/ai/codex-expense-summary/expenses.csv
+!/ai/codex-expense-summary/.agents/
+!/ai/codex-expense-summary/.agents/skills/
+!/ai/codex-expense-summary/.agents/skills/project-orientation/
+!/ai/codex-expense-summary/.agents/skills/project-orientation/SKILL.md
