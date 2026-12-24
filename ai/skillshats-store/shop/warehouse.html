@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>SkillsHats Store · Warehouse simulator</title>
+<style>body{background:#14191f;color:white;font:22px system-ui;margin:10vh auto;max-width:840px}button{font:inherit;padding:12px 24px}</style>
+<strong>SkillsHats Store</strong>
+<h1>Warehouse simulator</h1>
+<button id="ship">Ship order #1044</button>
+<p role="status"></p>
+<script>
+document.querySelector('button').onclick = async () => {
+  const res = await fetch('/orders/1044/ship', {method:'POST', headers:{'Content-Type':'application/json'}});
+  document.querySelector('p').textContent = (res.ok ? 'Order #1044 · ' : 'Shipment refused · #1044 · ') + (await res.json()).status;
+};
+</script>
